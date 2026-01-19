@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --dark-mode: selector;
+}
+
+@variant dark (&:where(.dark, .dark *));
+
+html {
+  color-scheme: light;
+}
+
+/* Standard Card Utilities */
+.card {
+  @apply bg-white border border-gray-200 shadow-sm transition-all;
+}
+
+/* Transitions */
+html {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body {
+  background-color: #f8fafc; /* slate-50 */
+  color: #0f172a; /* slate-900 */
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
